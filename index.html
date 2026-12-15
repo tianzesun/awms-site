@@ -19,6 +19,7 @@
       </a>
       <nav aria-label="Main" class="hidden items-center gap-7 text-sm text-ink-soft md:flex">
         <a href="#year" class="hover:text-ink">Product</a>
+        <a href="#screens" class="hover:text-ink">Screens</a>
         <a href="#fit" class="hover:text-ink">Fit</a>
         <a href="#implementation" class="hover:text-ink">Implementation</a>
         <a href="#security" class="hover:text-ink">Security</a>
@@ -139,6 +140,54 @@
             <p class="mt-2 text-sm leading-relaxed text-ink-soft">Faculty acknowledge, the chair signs off, and the year is kept as a numbered revision.</p>
           </li>
         </ol>
+      </div>
+    </section>
+
+    <!-- Screens from the app (faculty names and photos replaced with fictional ones) -->
+    <section id="screens" class="mx-auto max-w-6xl px-6 py-24">
+      <div class="grid gap-6 md:grid-cols-[1fr_2fr] md:items-end">
+        <h2 class="display text-3xl sm:text-4xl">Inside AWMS</h2>
+        <p class="leading-relaxed text-ink-soft md:justify-self-end md:max-w-xl">Screens from the working app. Faculty names and photos have been replaced with fictional ones. Select a screen to see it full size.</p>
+      </div>
+      <div class="mt-12">
+          <figure>
+            <a href="screens/faculty-1440.webp" class="screen block focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">
+              <img src="/screens/faculty-1440.webp" srcset="/screens/faculty-800.webp 800w, /screens/faculty-1440.webp 1440w" sizes="(min-width: 1152px) 72rem, 100vw" width="1440" height="900" loading="lazy" decoding="async" alt="AWMS faculty workload view for a fictional faculty member: annual totals for teaching, service, supervision, releases, research and adjustments, a load bar against the expected load, the enrolment bonuses applied by policy and a two-year rolling window" class="block h-auto w-full" />
+            </a>
+            <figcaption class="mt-3 text-sm text-ink-soft">One faculty member's year, with every policy effect listed. Releases and leave lower the target, and a two-year window shows the load over time.</figcaption>
+          </figure>
+      </div>
+      <div class="mt-14 grid gap-x-8 gap-y-12 sm:grid-cols-2">
+          <figure>
+            <a href="screens/calculation-1440.webp" class="screen block focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">
+              <img src="/screens/calculation-1440.webp" srcset="/screens/calculation-800.webp 800w, /screens/calculation-1440.webp 1440w" sizes="(min-width: 1024px) 34rem, 100vw" width="1440" height="900" loading="lazy" decoding="async" alt="Workload calculation window: the term total written as teaching plus policy, each course section and each large-enrolment bonus listed as its own line, and the annual capacity used so far" class="block h-auto w-full" />
+            </a>
+            <figcaption class="mt-3 text-sm text-ink-soft">Every total opens to the calculation behind it, line by line.</figcaption>
+          </figure>
+          <figure>
+            <a href="screens/dashboard-1440.webp" class="screen block focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">
+              <img src="/screens/dashboard-1440.webp" srcset="/screens/dashboard-800.webp 800w, /screens/dashboard-1440.webp 1440w" sizes="(min-width: 1024px) 34rem, 100vw" width="1440" height="900" loading="lazy" decoding="async" alt="Workload summary dashboard: the term's progress from course data to term lock in eight steps, an overload alert, items needing attention, section assignment progress and faculty eligible for leave" class="block h-auto w-full" />
+            </a>
+            <figcaption class="mt-3 text-sm text-ink-soft">The term at a glance, from the course-data sync to the term lock.</figcaption>
+          </figure>
+          <figure>
+            <a href="screens/reports-1440.webp" class="screen block focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">
+              <img src="/screens/reports-1440.webp" srcset="/screens/reports-800.webp 800w, /screens/reports-1440.webp 1440w" sizes="(min-width: 1024px) 34rem, 100vw" width="1440" height="900" loading="lazy" decoding="async" alt="Reports and analytics: department totals, a workload trend chart, the split of underloaded, balanced and overloaded faculty, faculty by discipline and a list of overloaded faculty" class="block h-auto w-full" />
+            </a>
+            <figcaption class="mt-3 text-sm text-ink-soft">Department reports by term and discipline.</figcaption>
+          </figure>
+          <figure>
+            <a href="screens/history-1440.webp" class="screen block focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">
+              <img src="/screens/history-1440.webp" srcset="/screens/history-800.webp 800w, /screens/history-1440.webp 1440w" sizes="(min-width: 1024px) 34rem, 100vw" width="1440" height="900" loading="lazy" decoding="async" alt="Academic history window for one faculty member: appointment details and a bar chart of annual workload across two academic years" class="block h-auto w-full" />
+            </a>
+            <figcaption class="mt-3 text-sm text-ink-soft">Each person's workload history across academic years.</figcaption>
+          </figure>
+          <figure>
+            <a href="screens/settings-1440.webp" class="screen block focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">
+              <img src="/screens/settings-1440.webp" srcset="/screens/settings-800.webp 800w, /screens/settings-1440.webp 1440w" sizes="(min-width: 1024px) 34rem, 100vw" width="1440" height="900" loading="lazy" decoding="async" alt="Settings: recalculate workload for an academic year, and the department's overload, underload and default workload thresholds in FCE per year" class="block h-auto w-full" />
+            </a>
+            <figcaption class="mt-3 text-sm text-ink-soft">Department thresholds, and recalculation that leaves locked terms alone.</figcaption>
+          </figure>
       </div>
     </section>
 
@@ -333,7 +382,7 @@
   <footer class="border-t border-line">
     <div class="mx-auto flex max-w-6xl flex-col gap-3 px-6 py-8 text-xs text-ink-faint sm:flex-row sm:items-center sm:justify-between">
       <p><span class="font-serif text-sm font-semibold text-ink">AWMS</span> · Academic Workload Management System · Developed at the University of Toronto</p>
-      <p>Product screens are illustrations with fictional names and figures.</p>
+      <p>Drawn screens are illustrations with fictional names and figures. Screens from the app show faculty names and photos replaced with fictional ones.</p>
     </div>
   </footer>
 </body>

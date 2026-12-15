@@ -1,8 +1,10 @@
 # AWMS showcase site
 
 A one-page static site that presents AWMS (Academic Workload Management System)
-to universities. The product screens are HTML mock-ups
-with fictional names and figures: no real faculty data appears anywhere.
+to universities. The drawn product screens are HTML mock-ups
+with fictional names and figures. The screenshots in `public/screens/` come
+from the working app, with every faculty name and photo replaced by a fictional
+one; never add a capture that shows a real person's name or photo.
 
 ## Develop
 
@@ -23,3 +25,4 @@ be hosted anywhere static files are served (GitHub Pages, U of T web hosting).
 - "Book a demo" buttons scroll to the contact section, which has the one
   `mailto:` link and the address shown beside it; change both together.
 - Keep claims to what the app actually does, and keep mock-up data fictional.
+- Screenshots: WebP at 1440 and 800 pixels wide (16:10) in `public/screens/`, with names and photos replaced before they are added.
